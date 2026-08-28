@@ -1,0 +1,6 @@
+{
+  "name": "Crickex Sports & Casino Portal",
+  "description": "Exact replica of the Crickex Bangladesh sports betting and online casino gaming platform with live cricket exchange, slot and live casino games, deposit & withdrawal, daily challenges, and user profile management in Bengali.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
